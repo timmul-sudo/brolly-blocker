@@ -1,6 +1,6 @@
 # Brolly Blocker
 
-A windy-beach timing game for phones and desktop. Umbrellas tumble down the sand towards you: line up with each one, then block it just before it lands. Three misses and the sandcastle is gone.
+A windy-beach timing game for phones and desktop. Umbrellas tumble down the sand towards you: line up with each one, then drop to one knee and block it just before it lands. Now and then it's a beach ball instead, which can't be blocked, so dodge it. Three slips and the sandcastle is gone.
 
 ## Controls
 
@@ -15,4 +15,4 @@ Everything is in `index.html`, with no build step. Open it in a browser, or host
 
 ## Tuning
 
-The constants near the top of the script set the difficulty: `HOLD` (how long the block lasts, in seconds), `REST` (recovery), `SHARP` (window for a timing bonus), `CLEAN` and `REACH` (how closely you must line up). `spawn()` sets how fast umbrellas arrive.
+The constants near the top of the script set the difficulty: `HOLD` (how long the block lasts, in seconds), `REST` (recovery), `SHARP` (window for a timing bonus), `CLEAN` and `REACH` (how closely you must line up). `BONK` is how close a beach ball has to be to hit you. `spawn()` sets how fast things arrive and how often a ball turns up.
